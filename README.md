@@ -3,6 +3,11 @@
 Signed Flatpak repository for apps by M0Rf30, served from GitHub Pages at
 <https://m0rf30.github.io/flatpak/>. Runtimes come from Flathub.
 
+| App | Id |
+|---|---|
+| [OpenCIE](https://github.com/M0Rf30/opencie) | `io.github.m0rf30.opencie` |
+| [emporio](https://github.com/M0Rf30/emporio) | `io.github.m0rf30.Emporio` |
+
 ## Install
 
 ```sh
