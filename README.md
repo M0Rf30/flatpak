@@ -1,0 +1,46 @@
+# M0Rf30 Flatpak repository
+
+Signed Flatpak repository for apps by M0Rf30, served from GitHub Pages at
+<https://m0rf30.github.io/flatpak/>. Runtimes come from Flathub.
+
+## Install
+
+```sh
+flatpak remote-add --user --if-not-exists m0rf30 https://m0rf30.github.io/flatpak/m0rf30.flatpakrepo
+flatpak install --user m0rf30 io.github.m0rf30.opencie
+```
+
+Or install one app directly, which adds the remote too:
+
+```sh
+flatpak install --user https://m0rf30.github.io/flatpak/io.github.m0rf30.opencie.flatpakref
+```
+
+## How it works
+
+`scripts/build-repo.sh` rebuilds the whole repository on every run: for each app in
+`apps.json` it downloads the `.flatpak` bundles of the app's latest GitHub release (one
+per architecture), imports them into a fresh OSTree repo, signs everything with the
+repository key, generates static deltas and the appstream branch, and writes
+`m0rf30.flatpakrepo`, one `.flatpakref` per app and an index page into `site/`.
+The repo keeps only the latest commit of each app.
+
+`.github/workflows/publish.yml` runs it daily, on push, manually, and on a
+`repository_dispatch` of type `app-released`, then deploys `site/` to Pages.
+
+## Adding an app
+
+1. Make the app's release workflow attach `<name>-<tag>-x86_64.flatpak` and
+   `<name>-<tag>-aarch64.flatpak` bundles (built with `flatpak build-bundle
+   --runtime-repo=https://flathub.org/repo/flathub.flatpakrepo`).
+2. Add an entry to `apps.json`; `asset` is a glob where `{arch}` is replaced by the
+   architecture.
+3. Optionally, at the end of the release job, trigger a rebuild:
+   `gh api repos/M0Rf30/flatpak/dispatches -f event_type=app-released` (needs a token
+   with access to this repo).
+
+## Signing key
+
+The private key lives in the `GPG_PRIVATE_KEY` secret; its public half is embedded in the
+`.flatpakrepo` and `.flatpakref` files. Clients pin the key at `remote-add`, so rotating it
+means users must re-add the remote: keep the key.
