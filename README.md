@@ -7,6 +7,7 @@ Signed Flatpak repository for apps by M0Rf30, served from GitHub Pages at
 |---|---|
 | [OpenCIE](https://github.com/M0Rf30/opencie) | `io.github.m0rf30.opencie` |
 | [emporio](https://github.com/M0Rf30/emporio) | `io.github.m0rf30.Emporio` |
+| [sonda](https://github.com/M0Rf30/sonda) | `io.github.m0rf30.Sonda` |
 
 ## Install
 
@@ -35,8 +36,8 @@ The repo keeps only the latest commit of each app.
 
 ## Adding an app
 
-1. Make the app's release workflow attach `<name>-<tag>-x86_64.flatpak` and
-   `<name>-<tag>-aarch64.flatpak` bundles (built with `flatpak build-bundle
+1. Make the app's release workflow attach `<name>-<version>-x86_64.flatpak` and
+   `<name>-<version>-aarch64.flatpak` bundles (built with `flatpak build-bundle
    --runtime-repo=https://flathub.org/repo/flathub.flatpakrepo`).
 2. Add an entry to `apps.json`; `asset` is a glob where `{arch}` is replaced by the
    architecture.
