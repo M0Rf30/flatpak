@@ -8,8 +8,11 @@ on:
     types: [app-released]
   push:
     branches: [main]
+  # Every 30 minutes the check job compares each app's latest release with the
+  # published versions.json and rebuilds only when one moved: new releases land
+  # without any token or dispatch in the app repos.
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "*/30 * * * *"
 
 permissions:
   contents: read
@@ -21,7 +24,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.check.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != schedule ] || ./scripts/changed.sh; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: check
+    if: needs.check.outputs.changed == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

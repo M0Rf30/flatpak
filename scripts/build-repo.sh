@@ -38,6 +38,7 @@ jq -c '.[]' apps.json | while read -r app; do
   pattern=$(jq -r .asset <<<"$app")
   tag=$(gh release view -R "$src" --json tagName --jq .tagName)
   echo "→ $id $tag ($src)"
+  printf '%s\t%s\n' "$id" "$tag" >>"$work/versions"
   for arch in $ARCHES; do
     dir="$work/$id/$arch"
     mkdir -p "$dir"
@@ -88,6 +89,11 @@ GPGKey=$pubkey
 EOF
   rows+="<li><a href=\"$id.flatpakref\">$id</a> <code>flatpak install --user $BASE_URL/$id.flatpakref</code></li>"
 done
+
+# The release tag of each app in this build: the workflow compares it with the latest
+# releases to rebuild only when one moved (scripts/changed.sh).
+jq -Rn '[inputs | split("\t") | {(.[0]): .[1]}] | add // {}' <"$work/versions" \
+  >"$OUT/versions.json"
 
 touch "$OUT/.nojekyll"
 cat >"$OUT/index.html" <<EOF
