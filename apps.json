@@ -1,7 +1,7 @@
 [
   {
-    "id": "io.github.m0rf30.opencie",
-    "repo": "M0Rf30/opencie",
+    "id": "io.github.m0rf30.Aulos",
+    "repo": "M0Rf30/aulos",
     "asset": "*-{arch}.flatpak"
   },
   {
@@ -10,13 +10,18 @@
     "asset": "*-{arch}.flatpak"
   },
   {
-    "id": "io.github.m0rf30.Sonda",
-    "repo": "M0Rf30/sonda",
+    "id": "io.github.m0rf30.opencie",
+    "repo": "M0Rf30/opencie",
     "asset": "*-{arch}.flatpak"
   },
   {
-    "id": "io.github.m0rf30.Aulos",
-    "repo": "M0Rf30/aulos",
+    "id": "io.github.m0rf30.Orf",
+    "repo": "M0Rf30/orf",
+    "asset": "*-{arch}.flatpak"
+  },
+  {
+    "id": "io.github.m0rf30.Sonda",
+    "repo": "M0Rf30/sonda",
     "asset": "*-{arch}.flatpak"
   }
 ]
