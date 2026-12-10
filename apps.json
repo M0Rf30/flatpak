@@ -1,5 +1,10 @@
 [
   {
+    "id": "dev.t21.kitab",
+    "repo": "t21dev/kitab",
+    "asset": "*_{arch}.flatpak"
+  },
+  {
     "id": "io.github.m0rf30.Aulos",
     "repo": "M0Rf30/aulos",
     "asset": "*-{arch}.flatpak"
