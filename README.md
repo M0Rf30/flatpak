@@ -9,6 +9,7 @@ Signed Flatpak repository for apps by M0Rf30, served from GitHub Pages at
 | [emporio](https://github.com/M0Rf30/emporio) | `io.github.m0rf30.Emporio` |
 | [OpenCIE](https://github.com/M0Rf30/opencie) | `io.github.m0rf30.opencie` |
 | [orf](https://github.com/M0Rf30/orf) | `io.github.m0rf30.Orf` |
+| [Quill](https://github.com/shinycake/quill) | `io.github.shinycake.Quill` |
 | [sonda](https://github.com/M0Rf30/sonda) | `io.github.m0rf30.Sonda` |
 
 ## Install
