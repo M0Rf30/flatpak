@@ -12,6 +12,7 @@ Signed Flatpak repository for apps by M0Rf30, served from GitHub Pages at
 | [orf](https://github.com/M0Rf30/orf) | `io.github.m0rf30.orf` |
 | [Quill](https://github.com/shinycake/quill) | `io.github.shinycake.Quill` |
 | [sonda](https://github.com/M0Rf30/sonda) | `io.github.m0rf30.sonda` |
+| [Sonora](https://github.com/sonorahq/sonora) | `io.github.nolight132.sonora` |
 
 ## Install
 

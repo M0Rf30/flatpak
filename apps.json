@@ -30,6 +30,11 @@
     "asset": "*-{arch}.flatpak"
   },
   {
+    "id": "io.github.nolight132.sonora",
+    "repo": "sonorahq/sonora",
+    "asset": "*-{arch}.flatpak"
+  },
+  {
     "id": "io.github.shinycake.Quill",
     "repo": "shinycake/quill",
     "asset": "*-{arch}.flatpak"
