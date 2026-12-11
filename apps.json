@@ -5,12 +5,12 @@
     "asset": "*_{arch}.flatpak"
   },
   {
-    "id": "io.github.m0rf30.Aulos",
+    "id": "io.github.m0rf30.aulos",
     "repo": "M0Rf30/aulos",
     "asset": "*-{arch}.flatpak"
   },
   {
-    "id": "io.github.m0rf30.Emporio",
+    "id": "io.github.m0rf30.emporio",
     "repo": "M0Rf30/emporio",
     "asset": "*-{arch}.flatpak"
   },
@@ -20,12 +20,12 @@
     "asset": "*-{arch}.flatpak"
   },
   {
-    "id": "io.github.m0rf30.Orf",
+    "id": "io.github.m0rf30.orf",
     "repo": "M0Rf30/orf",
     "asset": "*-{arch}.flatpak"
   },
   {
-    "id": "io.github.m0rf30.Sonda",
+    "id": "io.github.m0rf30.sonda",
     "repo": "M0Rf30/sonda",
     "asset": "*-{arch}.flatpak"
   },
