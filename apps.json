@@ -1,5 +1,10 @@
 [
   {
+    "id": "com.remcostoeten.kuizer",
+    "repo": "remcostoeten/kuizer",
+    "asset": "kuizer-{arch}.flatpak"
+  },
+  {
     "id": "dev.t21.kitab",
     "repo": "t21dev/kitab",
     "asset": "*_{arch}.flatpak"
