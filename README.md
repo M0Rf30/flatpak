@@ -5,6 +5,7 @@ Signed Flatpak repository for apps by M0Rf30, served from GitHub Pages at
 
 | App | Id |
 |---|---|
+| [Ardia](https://github.com/ardia-browser/ardia) | `dev.ardia.Ardia` |
 | [aulos](https://github.com/M0Rf30/aulos) | `io.github.m0rf30.aulos` |
 | [emporio](https://github.com/M0Rf30/emporio) | `io.github.m0rf30.emporio` |
 | [Kitab](https://github.com/t21dev/kitab) | `dev.t21.kitab` |

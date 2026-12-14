@@ -5,6 +5,11 @@
     "asset": "kuizer-{arch}.flatpak"
   },
   {
+    "id": "dev.ardia.Ardia",
+    "repo": "ardia-browser/ardia",
+    "asset": "*-linux-x64.flatpak"
+  },
+  {
     "id": "dev.t21.kitab",
     "repo": "t21dev/kitab",
     "asset": "*_{arch}.flatpak"
