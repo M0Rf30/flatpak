@@ -45,6 +45,11 @@
     "asset": "*-{arch}.flatpak"
   },
   {
+    "id": "io.github.piwqust.BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "asset": "bolttorrent-linux-*.flatpak"
+  },
+  {
     "id": "io.github.shinycake.Quill",
     "repo": "shinycake/quill",
     "asset": "*-{arch}.flatpak"
